@@ -2,8 +2,8 @@
     "$schema": "https://github.com/Open-Systems-Pharmacology/QualificationPlan/releases/download/v3.1/OSP_Qualification_Plan_Schema.json",
     "Projects": [
         {
-            "Id": "Compound",
-            "Path": "../../Compound.json",
+            "Id": "Caffeine",
+            "Path": "../../Caffeine-Model.json",
             "BuildingBlocks": [],
             "SimulationParameters": []
         }
@@ -121,13 +121,33 @@
         },
         "AllPlots": [
             {
-                "Project": "Compound",
-                "Simulation": "Sim 1 - intravenous",
+                "Project": "Caffeine",
+                "Simulation": "Caffeine IV infusion 3 mg per KG",
                 "SectionReference": "ct-profiles"
             },
             {
-                "Project": "Compound",
-                "Simulation": "Sim 2 - peroral",
+                "Project": "Caffeine",
+                "Simulation": "Caffeine IV infusion 5 mg per KG",
+                "SectionReference": "ct-profiles"
+            },
+            {
+                "Project": "Caffeine",
+                "Simulation": "Caffeine PO 250 mg",
+                "SectionReference": "ct-profiles"
+            },
+            {
+                "Project": "Caffeine",
+                "Simulation": "Caffeine PO 500 mg",
+                "SectionReference": "ct-profiles"
+            },
+            {
+                "Project": "Caffeine",
+                "Simulation": "Caffeine PO wgt 3 mg per kg",
+                "SectionReference": "ct-profiles"
+            },
+            {
+                "Project": "Caffeine",
+                "Simulation": "Caffeine PO wgt 5 mg per KG",
                 "SectionReference": "ct-profiles"
             }
         ],
@@ -150,11 +170,18 @@
                         "Symbol": "Circle",
                         "OutputMappings": [
                             {
-                                "Project": "Compound",
-                                "Simulation": "Sim 1 - intravenous",
-                                "Output": "Organism|PeripheralVenousBlood|COMPOUND|Plasma (Peripheral Venous Blood)",
-                                "ObservedData": "Observed data iv",
-                                "Color": "#FF0000"
+                                "Project": "Caffeine",
+                                "Simulation": "Caffeine IV infusion 3 mg per KG",
+                                "Output": "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Wahlländer_1989_IV_3mgkg",
+                                "Color": "#1B9E77"
+                            },
+                            {
+                                "Project": "Caffeine",
+                                "Simulation": "Caffeine IV infusion 5 mg per KG",
+                                "Output": "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Blanchard_1982.Caffeine_iv.0.5mgkg",
+                                "Color": "#E41A1C"
                             }
                         ]
                     },
@@ -163,11 +190,60 @@
                         "Symbol": "Square",
                         "OutputMappings": [
                             {
-                                "Project": "Compound",
-                                "Simulation": "Sim 2 - peroral",
-                                "Output": "Organism|PeripheralVenousBlood|COMPOUND|Plasma (Peripheral Venous Blood)",
-                                "ObservedData": "Observed data po",
-                                "Color": "#FF0000"
+                                "Project": "Caffeine",
+                                "Simulation": "Caffeine PO 250 mg",
+                                "Output": "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Kaplan_et_al-1997.250mg",
+                                "Color": "#FF7F00"
+                            },
+                            {
+                                "Project": "Caffeine",
+                                "Simulation": "Caffeine PO 250 mg",
+                                "Output": "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Cysneiros_et_al.250mg",
+                                "Color": "#4DAF4A"
+                            },
+                            {
+                                "Project": "Caffeine",
+                                "Simulation": "Caffeine PO 500 mg",
+                                "Output": "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Cysneiros_et_al.500mg",
+                                "Color": "#984EA3"
+                            },
+                            {
+                                "Project": "Caffeine",
+                                "Simulation": "Caffeine PO 500 mg",
+                                "Output": "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Kaplan_et_al-1997.500mg",
+                                "Color": "#A65628"
+                            },
+                            {
+                                "Project": "Caffeine",
+                                "Simulation": "Caffeine PO wgt 3 mg per kg",
+                                "Output": "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Maish_et_al-1996.Caffeine.3.3mgkg.1",
+                                "Color": "#F781BF"
+                            },
+                            {
+                                "Project": "Caffeine",
+                                "Simulation": "Caffeine PO wgt 3 mg per kg",
+                                "Output": "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Maish_et_al-1996.Caffeine.3.3mgkg.2",
+                                "Color": "#999999"
+                            },
+                            {
+                                "Project": "Caffeine",
+                                "Simulation": "Caffeine PO wgt 3 mg per kg",
+                                "Output": "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Maish_et_al-1996.Caffeine.3.3mgkg.3",
+                                "Color": "#66C2A5"
+                            },
+                            {
+                                "Project": "Caffeine",
+                                "Simulation": "Caffeine PO wgt 5 mg per KG",
+                                "Output": "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Blanchard_1982.Caffeine_po.0.5mgkg",
+                                "Color": "#377EB8"
                             }
                         ]
                     }
@@ -180,14 +256,14 @@
     },
     "Inputs": [
         {
-            "Project": "Compound",
-            "Name": "COMPOUND",
+            "Project": "Caffeine",
+            "Name": "Caffeine",
             "Type": "Compound",
             "SectionReference": "final-input-parameters"
         },
         {
-            "Project": "Compound",
-            "Name": "Tablet",
+            "Project": "Caffeine",
+            "Name": "Solution",
             "Type": "Formulation",
             "SectionReference": "final-input-parameters"
         }

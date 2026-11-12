@@ -1,5 +1,5 @@
 {
-  "Name": "Ethinylestradiol-Caffeine-DDI",
+  "Name": "Caffeine-Model",
   "Version": 81,
   "ApplicationName": "PK-Sim",
   "ExpressionProfiles": [
@@ -241,68 +241,8 @@
   ],
   "Formulations": [
     {
-      "Name": "Particle dissolution",
-      "FormulationType": "Formulation_Particles",
-      "Parameters": [
-        {
-          "Name": "Thickness (unstirred water layer)",
-          "Value": 20.0,
-          "Unit": "µm",
-          "ValueOrigin": {
-            "Id": 32,
-            "Source": "Publication",
-            "Description": "Willmann S, Thelen K, Becker C, et al. Mechanism-based prediction of particle size-dependent dissolution and absorption: cilostazol pharmacokinetics in dogs. Eur J Pharm Biopharm. 2010 Sep;76(1):83-94 https://doi.org/10.1016/j.ejpb.2010.06.003"
-          }
-        },
-        {
-          "Name": "Type of particle size distribution",
-          "Value": 0.0,
-          "ValueOrigin": {}
-        },
-        {
-          "Name": "Particle radius (mean)",
-          "Value": 10.0,
-          "Unit": "µm",
-          "ValueOrigin": {}
-        },
-        {
-          "Name": "Thickness limit (unstirred water layer)",
-          "Value": 0.003,
-          "Unit": "cm",
-          "ValueOrigin": {
-            "Id": 119,
-            "Source": "Publication",
-            "Description": "Paul Vrenken, Maria Vertzoni, Sebastian Frechen, Juri Solodenko, Michaela Meyer, Uwe Muenster, André Dallmann. Development of a novel physiologically based biopharmaceutics modeling (PBBM) framework using the open systems pharmacology suite, part 2: in vivo pharmacokinetic modeling of vericiguat. Eur J Pharm Sci. 2025 Sep 1:212:107189. doi: 10.1016/j.ejps.2025.107189"
-          }
-        },
-        {
-          "Name": "Use Hydrodynamic Model",
-          "Value": 1.0,
-          "ValueOrigin": {
-            "Id": 119,
-            "Source": "Publication",
-            "Description": "Paul Vrenken, Maria Vertzoni, Sebastian Frechen, Juri Solodenko, Michaela Meyer, Uwe Muenster, André Dallmann. Development of a novel physiologically based biopharmaceutics modeling (PBBM) framework using the open systems pharmacology suite, part 2: in vivo pharmacokinetic modeling of vericiguat. Eur J Pharm Sci. 2025 Sep 1:212:107189. doi: 10.1016/j.ejps.2025.107189"
-          }
-        },
-        {
-          "Name": "Use Effective Diffusion",
-          "Value": 0.0,
-          "ValueOrigin": {
-            "Id": 119,
-            "Source": "Publication",
-            "Description": "Paul Vrenken, Maria Vertzoni, Sebastian Frechen, Juri Solodenko, Michaela Meyer, Uwe Muenster, André Dallmann. Development of a novel physiologically based biopharmaceutics modeling (PBBM) framework using the open systems pharmacology suite, part 2: in vivo pharmacokinetic modeling of vericiguat. Eur J Pharm Sci. 2025 Sep 1:212:107189. doi: 10.1016/j.ejps.2025.107189"
-          }
-        },
-        {
-          "Name": "Use Hintz-Johnson",
-          "Value": 1.0,
-          "ValueOrigin": {
-            "Id": 119,
-            "Source": "Publication",
-            "Description": "Paul Vrenken, Maria Vertzoni, Sebastian Frechen, Juri Solodenko, Michaela Meyer, Uwe Muenster, André Dallmann. Development of a novel physiologically based biopharmaceutics modeling (PBBM) framework using the open systems pharmacology suite, part 2: in vivo pharmacokinetic modeling of vericiguat. Eur J Pharm Sci. 2025 Sep 1:212:107189. doi: 10.1016/j.ejps.2025.107189"
-          }
-        }
-      ]
+      "Name": "Solution",
+      "FormulationType": "Formulation_Dissolved"
     }
   ],
   "Protocols": [
@@ -361,6 +301,156 @@
         }
       ],
       "TimeUnit": "h"
+    },
+    {
+      "Name": "3 mg per kg Infusion (10 min)",
+      "ApplicationType": "Intravenous",
+      "DosingInterval": "Single",
+      "Parameters": [
+        {
+          "Name": "Start time",
+          "Value": 0.0,
+          "Unit": "h",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "InputDose",
+          "Value": 3.0,
+          "Unit": "mg/kg",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "Infusion time",
+          "Value": 10.0,
+          "Unit": "min",
+          "ValueOrigin": {}
+        }
+      ]
+    },
+    {
+      "Name": "3.3 mg per kg PO",
+      "ApplicationType": "Oral",
+      "DosingInterval": "Single",
+      "Parameters": [
+        {
+          "Name": "Start time",
+          "Value": 0.0,
+          "Unit": "h",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "InputDose",
+          "Value": 3.3,
+          "Unit": "mg/kg",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg",
+          "ValueOrigin": {}
+        }
+      ]
+    },
+    {
+      "Name": "5 mg per kg Infusion (30 min)",
+      "ApplicationType": "Intravenous",
+      "DosingInterval": "Single",
+      "Parameters": [
+        {
+          "Name": "Start time",
+          "Value": 0.0,
+          "Unit": "h",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "InputDose",
+          "Value": 5.0,
+          "Unit": "mg/kg",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "Infusion time",
+          "Value": 30.0,
+          "Unit": "min",
+          "ValueOrigin": {}
+        }
+      ]
+    },
+    {
+      "Name": "5 mg per kg PO",
+      "ApplicationType": "Oral",
+      "DosingInterval": "Single",
+      "Parameters": [
+        {
+          "Name": "Start time",
+          "Value": 0.0,
+          "Unit": "h",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "InputDose",
+          "Value": 5.0,
+          "Unit": "mg/kg",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg",
+          "ValueOrigin": {}
+        }
+      ]
+    },
+    {
+      "Name": "250 mg PO",
+      "ApplicationType": "Oral",
+      "DosingInterval": "Single",
+      "Parameters": [
+        {
+          "Name": "Start time",
+          "Value": 0.0,
+          "Unit": "h",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "InputDose",
+          "Value": 250.0,
+          "Unit": "mg",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg",
+          "ValueOrigin": {}
+        }
+      ]
+    },
+    {
+      "Name": "500 mg PO",
+      "ApplicationType": "Oral",
+      "DosingInterval": "Single",
+      "Parameters": [
+        {
+          "Name": "Start time",
+          "Value": 0.0,
+          "Unit": "h",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "InputDose",
+          "Value": 500.0,
+          "Unit": "mg",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg",
+          "ValueOrigin": {}
+        }
+      ]
     }
   ],
   "Simulations": [
@@ -416,7 +506,7 @@
       ],
       "Parameters": [
         {
-          "Path": "Events|Caffeine 200mg on Day 20+30min|Particle dissolution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Path": "Events|Caffeine 200mg on Day 20+30min|Solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
           "Value": 3.5,
           "Unit": "ml/kg",
           "ValueOrigin": {}
@@ -453,7 +543,7 @@
             "Name": "Caffeine 200mg on Day 20+30min",
             "Formulations": [
               {
-                "Name": "Particle dissolution",
+                "Name": "Solution",
                 "Key": "Formulation"
               }
             ]
@@ -523,6 +613,2194 @@
         {
           "CompoundName": "Caffeine"
         }
+      ]
+    },
+    {
+      "Name": "Caffeine IV infusion 3 mg per KG",
+      "Model": "4Comp",
+      "ObservedData": [
+        "Wahlländer_1989_IV_3mgkg"
+      ],
+      "Solver": {},
+      "OutputSchema": [
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 0.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Resolution",
+              "Value": 20.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        },
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 16.0,
+              "Unit": "h",
+              "ValueOrigin": {
+                "Source": "Unknown"
+              }
+            },
+            {
+              "Name": "Resolution",
+              "Value": 4.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        }
+      ],
+      "Parameters": [
+        {
+          "Path": "Events|3 mg per kg Infusion (10 min)|No formulation|Application_1|ProtocolSchemaItem|Infusion time",
+          "Value": 10.0,
+          "Unit": "min",
+          "ValueOrigin": {}
+        }
+      ],
+      "OutputSelections": [
+        "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)"
+      ],
+      "Individual": "European female",
+      "Compounds": [
+        {
+          "Name": "Caffeine",
+          "CalculationMethods": [
+            "Cellular partition coefficient method - PK-Sim Standard",
+            "Cellular permeability - PK-Sim Standard"
+          ],
+          "Alternatives": [
+            {
+              "AlternativeName": "Caffeine_human_PO",
+              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
+            }
+          ],
+          "Processes": [
+            {
+              "Name": "CYP1A2-MM",
+              "MoleculeName": "CYP1A2"
+            },
+            {
+              "Name": "Renal Clearances-Birkett and Miners 1991",
+              "SystemicProcessType": "Renal"
+            }
+          ],
+          "Protocol": {
+            "Name": "3 mg per kg Infusion (10 min)"
+          }
+        }
+      ],
+      "HasResults": true,
+      "IndividualAnalyses": [
+        {
+          "Axes": [
+            {
+              "Unit": "h",
+              "Dimension": "Time",
+              "Type": "X",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "None",
+              "Scaling": "Linear",
+              "NumberMode": "Normal"
+            },
+            {
+              "Unit": "µmol/l",
+              "Dimension": "Concentration (molar)",
+              "Type": "Y",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "Solid",
+              "Scaling": "Log",
+              "NumberMode": "Normal"
+            }
+          ],
+          "Curves": [
+            {
+              "Name": "Caffeine IV infusion 3 mg per KG-Caffeine-Peripheral Venous Blood-Plasma-Concentration",
+              "X": "Time",
+              "Y": "Caffeine IV infusion 3 mg per KG|Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+              "CurveOptions": {
+                "Color": "#FF0000",
+                "LegendIndex": 1
+              }
+            },
+            {
+              "Name": "Wahlländer_1989_IV_3mgkg-Caffeine-Peripheral Venous Blood-Plasma-Conc ",
+              "X": "Wahlländer_1989_IV|Time ",
+              "Y": "Wahlländer_1989_IV_3mgkg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Conc ",
+              "CurveOptions": {
+                "Color": "#0000FF",
+                "LegendIndex": 2,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            }
+          ],
+          "Name": "Time Profile Analysis",
+          "FontAndSize": {
+            "Fonts": {
+              "AxisSize": 10,
+              "LegendSize": 8,
+              "TitleSize": 16,
+              "DescriptionSize": 12,
+              "OriginSize": 8,
+              "FontFamilyName": "Microsoft Sans Serif",
+              "WatermarkSize": 32
+            }
+          },
+          "Settings": {
+            "SideMarginsEnabled": true,
+            "LegendPosition": "RightInside",
+            "BackColor": "#00FFFFFF",
+            "DiagramBackColor": "#FFFFFF"
+          },
+          "OriginText": "Caffeine-Model\nCaffeine IV infusion 3 mg per KG"
+        }
+      ],
+      "OverwriteParameterSetSelections": [
+        {
+          "CompoundName": "Caffeine"
+        }
+      ]
+    },
+    {
+      "Name": "Caffeine IV infusion 5 mg per KG",
+      "Model": "4Comp",
+      "ObservedData": [
+        "Blanchard_1982.Caffeine_iv.0.5mgkg"
+      ],
+      "Solver": {},
+      "OutputSchema": [
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 0.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Resolution",
+              "Value": 20.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        },
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 16.0,
+              "Unit": "h",
+              "ValueOrigin": {
+                "Source": "Unknown"
+              }
+            },
+            {
+              "Name": "Resolution",
+              "Value": 4.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        }
+      ],
+      "Parameters": [
+        {
+          "Path": "Events|5 mg per kg Infusion (30 min)|No formulation|Application_1|ProtocolSchemaItem|Infusion time",
+          "Value": 30.0,
+          "Unit": "min",
+          "ValueOrigin": {}
+        }
+      ],
+      "OutputSelections": [
+        "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)"
+      ],
+      "Individual": "European female",
+      "Compounds": [
+        {
+          "Name": "Caffeine",
+          "CalculationMethods": [
+            "Cellular partition coefficient method - PK-Sim Standard",
+            "Cellular permeability - PK-Sim Standard"
+          ],
+          "Alternatives": [
+            {
+              "AlternativeName": "Caffeine_human_PO",
+              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
+            }
+          ],
+          "Processes": [
+            {
+              "Name": "CYP1A2-MM",
+              "MoleculeName": "CYP1A2"
+            },
+            {
+              "Name": "Renal Clearances-Birkett and Miners 1991",
+              "SystemicProcessType": "Renal"
+            }
+          ],
+          "Protocol": {
+            "Name": "5 mg per kg Infusion (30 min)"
+          }
+        }
+      ],
+      "HasResults": true,
+      "IndividualAnalyses": [
+        {
+          "Axes": [
+            {
+              "Unit": "h",
+              "Dimension": "Time",
+              "Type": "X",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "None",
+              "Scaling": "Linear",
+              "NumberMode": "Normal"
+            },
+            {
+              "Unit": "µmol/l",
+              "Dimension": "Concentration (molar)",
+              "Type": "Y",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "Solid",
+              "Scaling": "Log",
+              "NumberMode": "Normal"
+            }
+          ],
+          "Curves": [
+            {
+              "Name": "Caffeine IV infusion 5 mg per KG-Caffeine-Peripheral Venous Blood-Plasma-Concentration",
+              "X": "Time",
+              "Y": "Caffeine IV infusion 5 mg per KG|Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+              "CurveOptions": {
+                "Color": "#FF0000",
+                "LegendIndex": 1
+              }
+            },
+            {
+              "Name": "Blanchard_1982.Caffeine_iv.0.5mgkg-caffeine-Peripheral Venous Blood-Plasma-Concentration ",
+              "X": "Blanchard_1982.Caffeine_iv|Time ",
+              "Y": "Blanchard_1982.Caffeine_iv.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration ",
+              "CurveOptions": {
+                "Color": "#0000FF",
+                "LegendIndex": 2,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            }
+          ],
+          "Name": "Time Profile Analysis",
+          "FontAndSize": {
+            "Fonts": {
+              "AxisSize": 10,
+              "LegendSize": 8,
+              "TitleSize": 16,
+              "DescriptionSize": 12,
+              "OriginSize": 8,
+              "FontFamilyName": "Microsoft Sans Serif",
+              "WatermarkSize": 32
+            }
+          },
+          "Settings": {
+            "SideMarginsEnabled": true,
+            "LegendPosition": "RightInside",
+            "BackColor": "#00FFFFFF",
+            "DiagramBackColor": "#FFFFFF"
+          },
+          "OriginText": "Caffeine-Model\nCaffeine IV infusion 5 mg per KG"
+        }
+      ],
+      "OverwriteParameterSetSelections": [
+        {
+          "CompoundName": "Caffeine"
+        }
+      ]
+    },
+    {
+      "Name": "Caffeine PO 250 mg",
+      "Model": "4Comp",
+      "ObservedData": [
+        "Kaplan_et_al-1997.250mg",
+        "Cysneiros_et_al.250mg"
+      ],
+      "Solver": {},
+      "OutputSchema": [
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 0.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Resolution",
+              "Value": 20.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        },
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 24.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Resolution",
+              "Value": 4.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        }
+      ],
+      "Parameters": [
+        {
+          "Path": "Events|250 mg PO|Solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg",
+          "ValueOrigin": {}
+        }
+      ],
+      "OutputSelections": [
+        "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)"
+      ],
+      "Individual": "European female",
+      "Compounds": [
+        {
+          "Name": "Caffeine",
+          "CalculationMethods": [
+            "Cellular partition coefficient method - PK-Sim Standard",
+            "Cellular permeability - PK-Sim Standard"
+          ],
+          "Alternatives": [
+            {
+              "AlternativeName": "Caffeine_human_PO",
+              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
+            }
+          ],
+          "Processes": [
+            {
+              "Name": "CYP1A2-MM",
+              "MoleculeName": "CYP1A2"
+            },
+            {
+              "Name": "Renal Clearances-Birkett and Miners 1991",
+              "SystemicProcessType": "Renal"
+            }
+          ],
+          "Protocol": {
+            "Name": "250 mg PO",
+            "Formulations": [
+              {
+                "Name": "Solution",
+                "Key": "Formulation"
+              }
+            ]
+          }
+        }
+      ],
+      "HasResults": true,
+      "IndividualAnalyses": [
+        {
+          "Axes": [
+            {
+              "Unit": "h",
+              "Dimension": "Time",
+              "Type": "X",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "None",
+              "Scaling": "Linear",
+              "NumberMode": "Normal"
+            },
+            {
+              "Unit": "µmol/l",
+              "Dimension": "Concentration (molar)",
+              "Type": "Y",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "Solid",
+              "Scaling": "Log",
+              "NumberMode": "Normal"
+            }
+          ],
+          "Curves": [
+            {
+              "Name": "Caffeine PO 250 mg-Caffeine-Peripheral Venous Blood-Plasma-Concentration",
+              "X": "Time",
+              "Y": "Caffeine PO 250 mg|Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+              "CurveOptions": {
+                "Color": "#FF0000",
+                "LegendIndex": 1
+              }
+            },
+            {
+              "Name": "Kaplan_et_al-1997.250mg-Caffeine-Peripheral Venous Blood-Plasma-Concentration ",
+              "X": "Kaplan_et_al-1997-The_Journal_of_Clinical_Pharmacology.250mg|Time ",
+              "Y": "Kaplan_et_al-1997.250mg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration ",
+              "CurveOptions": {
+                "Color": "#0000FF",
+                "LegendIndex": 2,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            },
+            {
+              "Name": "Cysneiros_et_al.250mg-Caffeine-Peripheral Venous Blood-Plasma-Conc ",
+              "X": "Cysneiros_et_al-2007-Clinical_Pharmacology_&_Therapeutics.250mg|Time ",
+              "Y": "Cysneiros_et_al.250mg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Conc ",
+              "CurveOptions": {
+                "Color": "#008000",
+                "LegendIndex": 3,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            }
+          ],
+          "Name": "Time Profile Analysis",
+          "FontAndSize": {
+            "Fonts": {
+              "AxisSize": 10,
+              "LegendSize": 8,
+              "TitleSize": 16,
+              "DescriptionSize": 12,
+              "OriginSize": 8,
+              "FontFamilyName": "Microsoft Sans Serif",
+              "WatermarkSize": 32
+            }
+          },
+          "Settings": {
+            "SideMarginsEnabled": true,
+            "LegendPosition": "RightInside",
+            "BackColor": "#00FFFFFF",
+            "DiagramBackColor": "#FFFFFF"
+          },
+          "OriginText": "Caffeine-Model\nCaffeine PO 250 mg"
+        }
+      ],
+      "OverwriteParameterSetSelections": [
+        {
+          "CompoundName": "Caffeine"
+        }
+      ]
+    },
+    {
+      "Name": "Caffeine PO 500 mg",
+      "Model": "4Comp",
+      "ObservedData": [
+        "Cysneiros_et_al.500mg",
+        "Kaplan_et_al-1997.500mg"
+      ],
+      "Solver": {},
+      "OutputSchema": [
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 0.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Resolution",
+              "Value": 20.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        },
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 24.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Resolution",
+              "Value": 4.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        }
+      ],
+      "Parameters": [
+        {
+          "Path": "Events|500 mg PO|Solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg",
+          "ValueOrigin": {}
+        }
+      ],
+      "OutputSelections": [
+        "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)"
+      ],
+      "Individual": "European female",
+      "Compounds": [
+        {
+          "Name": "Caffeine",
+          "CalculationMethods": [
+            "Cellular partition coefficient method - PK-Sim Standard",
+            "Cellular permeability - PK-Sim Standard"
+          ],
+          "Alternatives": [
+            {
+              "AlternativeName": "Caffeine_human_PO",
+              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
+            }
+          ],
+          "Processes": [
+            {
+              "Name": "CYP1A2-MM",
+              "MoleculeName": "CYP1A2"
+            },
+            {
+              "Name": "Renal Clearances-Birkett and Miners 1991",
+              "SystemicProcessType": "Renal"
+            }
+          ],
+          "Protocol": {
+            "Name": "500 mg PO",
+            "Formulations": [
+              {
+                "Name": "Solution",
+                "Key": "Formulation"
+              }
+            ]
+          }
+        }
+      ],
+      "HasResults": true,
+      "IndividualAnalyses": [
+        {
+          "Axes": [
+            {
+              "Unit": "h",
+              "Dimension": "Time",
+              "Type": "X",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "None",
+              "Scaling": "Linear",
+              "NumberMode": "Normal"
+            },
+            {
+              "Unit": "µmol/l",
+              "Dimension": "Concentration (molar)",
+              "Type": "Y",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "Solid",
+              "Scaling": "Log",
+              "NumberMode": "Normal"
+            }
+          ],
+          "Curves": [
+            {
+              "Name": "Caffeine PO 500 mg-Caffeine-Peripheral Venous Blood-Plasma-Concentration",
+              "X": "Time",
+              "Y": "Caffeine PO 500 mg|Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+              "CurveOptions": {
+                "Color": "#FF0000",
+                "LegendIndex": 1
+              }
+            },
+            {
+              "Name": "Cysneiros_et_al.500mg-Caffeine-Peripheral Venous Blood-Plasma-Conc ",
+              "X": "Cysneiros_et_al-2007-Clinical_Pharmacology_&_Therapeutics.500mg|Time ",
+              "Y": "Cysneiros_et_al.500mg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Conc ",
+              "CurveOptions": {
+                "Color": "#0000FF",
+                "LegendIndex": 2,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            },
+            {
+              "Name": "Kaplan_et_al-1997.500mg-Caffeine-Peripheral Venous Blood-Plasma-Concentration ",
+              "X": "Kaplan_et_al-1997-The_Journal_of_Clinical_Pharmacology.500mg|Time ",
+              "Y": "Kaplan_et_al-1997.500mg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration ",
+              "CurveOptions": {
+                "Color": "#008000",
+                "LegendIndex": 3,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            }
+          ],
+          "Name": "Time Profile Analysis",
+          "FontAndSize": {
+            "Fonts": {
+              "AxisSize": 10,
+              "LegendSize": 8,
+              "TitleSize": 16,
+              "DescriptionSize": 12,
+              "OriginSize": 8,
+              "FontFamilyName": "Microsoft Sans Serif",
+              "WatermarkSize": 32
+            }
+          },
+          "Settings": {
+            "SideMarginsEnabled": true,
+            "LegendPosition": "RightInside",
+            "BackColor": "#00FFFFFF",
+            "DiagramBackColor": "#FFFFFF"
+          },
+          "OriginText": "Caffeine-Model\nCaffeine PO 500 mg"
+        }
+      ],
+      "OverwriteParameterSetSelections": [
+        {
+          "CompoundName": "Caffeine"
+        }
+      ]
+    },
+    {
+      "Name": "Caffeine PO wgt 3 mg per kg",
+      "Model": "4Comp",
+      "ObservedData": [
+        "Maish_et_al-1996.Caffeine.3.3mgkg.1",
+        "Maish_et_al-1996.Caffeine.3.3mgkg.2",
+        "Maish_et_al-1996.Caffeine.3.3mgkg.3"
+      ],
+      "Solver": {},
+      "OutputSchema": [
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 0.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Resolution",
+              "Value": 20.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        },
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 24.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Resolution",
+              "Value": 4.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        }
+      ],
+      "Parameters": [
+        {
+          "Path": "Events|3.3 mg per kg PO|Solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg",
+          "ValueOrigin": {}
+        }
+      ],
+      "OutputSelections": [
+        "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)"
+      ],
+      "Individual": "European female",
+      "Compounds": [
+        {
+          "Name": "Caffeine",
+          "CalculationMethods": [
+            "Cellular partition coefficient method - PK-Sim Standard",
+            "Cellular permeability - PK-Sim Standard"
+          ],
+          "Alternatives": [
+            {
+              "AlternativeName": "Caffeine_human_PO",
+              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
+            }
+          ],
+          "Processes": [
+            {
+              "Name": "CYP1A2-MM",
+              "MoleculeName": "CYP1A2"
+            },
+            {
+              "Name": "Renal Clearances-Birkett and Miners 1991",
+              "SystemicProcessType": "Renal"
+            }
+          ],
+          "Protocol": {
+            "Name": "3.3 mg per kg PO",
+            "Formulations": [
+              {
+                "Name": "Solution",
+                "Key": "Formulation"
+              }
+            ]
+          }
+        }
+      ],
+      "HasResults": true,
+      "IndividualAnalyses": [
+        {
+          "Axes": [
+            {
+              "Unit": "h",
+              "Dimension": "Time",
+              "Type": "X",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "None",
+              "Scaling": "Linear",
+              "NumberMode": "Normal"
+            },
+            {
+              "Unit": "µmol/l",
+              "Dimension": "Concentration (molar)",
+              "Type": "Y",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "Solid",
+              "Scaling": "Log",
+              "NumberMode": "Normal"
+            }
+          ],
+          "Curves": [
+            {
+              "Name": "Caffeine PO wgt 3 mg per kg-Caffeine-Peripheral Venous Blood-Plasma-Concentration",
+              "X": "Time",
+              "Y": "Caffeine PO wgt 3 mg per kg|Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+              "CurveOptions": {
+                "Color": "#FF0000",
+                "LegendIndex": 1
+              }
+            },
+            {
+              "Name": "Maish_et_al-1996.Caffeine.3.3mgkg.1-caffeine-Peripheral Venous Blood-Plasma-Concentration",
+              "X": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|Time",
+              "Y": "Maish_et_al-1996.Caffeine.3.3mgkg.1|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration",
+              "CurveOptions": {
+                "Color": "#0000FF",
+                "LegendIndex": 2,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            },
+            {
+              "Name": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg-caffeine-Peripheral Venous Blood-Plasma-Concentration(1)",
+              "X": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|Time",
+              "Y": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration(1)",
+              "CurveOptions": {
+                "Color": "#008000",
+                "LegendIndex": 3,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            },
+            {
+              "Name": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg-caffeine-Peripheral Venous Blood-Plasma-Concentration(2)",
+              "X": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|Time",
+              "Y": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration(2)",
+              "CurveOptions": {
+                "Color": "#FF00FF",
+                "LegendIndex": 4,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            }
+          ],
+          "Name": "Time Profile Analysis",
+          "FontAndSize": {
+            "Fonts": {
+              "AxisSize": 10,
+              "LegendSize": 8,
+              "TitleSize": 16,
+              "DescriptionSize": 12,
+              "OriginSize": 8,
+              "FontFamilyName": "Microsoft Sans Serif",
+              "WatermarkSize": 32
+            }
+          },
+          "Settings": {
+            "SideMarginsEnabled": true,
+            "LegendPosition": "BottomInside",
+            "BackColor": "#00FFFFFF",
+            "DiagramBackColor": "#FFFFFF"
+          },
+          "OriginText": "Caffeine-Model\nCaffeine PO wgt 3 mg per kg"
+        }
+      ],
+      "OverwriteParameterSetSelections": [
+        {
+          "CompoundName": "Caffeine"
+        }
+      ]
+    },
+    {
+      "Name": "Caffeine PO wgt 5 mg per KG",
+      "Model": "4Comp",
+      "ObservedData": [
+        "Blanchard_1982.Caffeine_po.0.5mgkg"
+      ],
+      "Solver": {},
+      "OutputSchema": [
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 0.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Resolution",
+              "Value": 20.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        },
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 16.0,
+              "Unit": "h",
+              "ValueOrigin": {
+                "Source": "Unknown"
+              }
+            },
+            {
+              "Name": "Resolution",
+              "Value": 4.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        }
+      ],
+      "Parameters": [
+        {
+          "Path": "Events|5 mg per kg PO|Solution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg",
+          "ValueOrigin": {}
+        }
+      ],
+      "OutputSelections": [
+        "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)"
+      ],
+      "Individual": "European female",
+      "Compounds": [
+        {
+          "Name": "Caffeine",
+          "CalculationMethods": [
+            "Cellular partition coefficient method - PK-Sim Standard",
+            "Cellular permeability - PK-Sim Standard"
+          ],
+          "Alternatives": [
+            {
+              "AlternativeName": "Caffeine_human_PO",
+              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
+            }
+          ],
+          "Processes": [
+            {
+              "Name": "CYP1A2-MM",
+              "MoleculeName": "CYP1A2"
+            },
+            {
+              "Name": "Renal Clearances-Birkett and Miners 1991",
+              "SystemicProcessType": "Renal"
+            }
+          ],
+          "Protocol": {
+            "Name": "5 mg per kg PO",
+            "Formulations": [
+              {
+                "Name": "Solution",
+                "Key": "Formulation"
+              }
+            ]
+          }
+        }
+      ],
+      "HasResults": true,
+      "IndividualAnalyses": [
+        {
+          "Axes": [
+            {
+              "Unit": "h",
+              "Dimension": "Time",
+              "Type": "X",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "None",
+              "Scaling": "Linear",
+              "NumberMode": "Normal"
+            },
+            {
+              "Unit": "µmol/l",
+              "Dimension": "Concentration (molar)",
+              "Type": "Y",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "Solid",
+              "Scaling": "Log",
+              "NumberMode": "Normal"
+            }
+          ],
+          "Curves": [
+            {
+              "Name": "Caffeine PO wgt 5 mg per KG-Caffeine-Peripheral Venous Blood-Plasma-Concentration",
+              "X": "Time",
+              "Y": "Caffeine PO wgt 5 mg per KG|Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+              "CurveOptions": {
+                "Color": "#FF0000",
+                "LegendIndex": 1
+              }
+            },
+            {
+              "Name": "Blanchard_1982.Caffeine_po.0.5mgkg-caffeine-Peripheral Venous Blood-Plasma-Concentration ",
+              "X": "Blanchard_1982.Caffeine_po|Time ",
+              "Y": "Blanchard_1982.Caffeine_po.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration ",
+              "CurveOptions": {
+                "Color": "#0000FF",
+                "LegendIndex": 2,
+                "LineStyle": "None",
+                "Symbol": "Circle"
+              }
+            }
+          ],
+          "Name": "Time Profile Analysis",
+          "FontAndSize": {
+            "Fonts": {
+              "AxisSize": 10,
+              "LegendSize": 8,
+              "TitleSize": 16,
+              "DescriptionSize": 12,
+              "OriginSize": 8,
+              "FontFamilyName": "Microsoft Sans Serif",
+              "WatermarkSize": 32
+            }
+          },
+          "Settings": {
+            "SideMarginsEnabled": true,
+            "LegendPosition": "RightInside",
+            "BackColor": "#00FFFFFF",
+            "DiagramBackColor": "#FFFFFF"
+          },
+          "OriginText": "Caffeine-Model\nCaffeine PO wgt 5 mg per KG"
+        }
+      ],
+      "OverwriteParameterSetSelections": [
+        {
+          "CompoundName": "Caffeine"
+        }
+      ]
+    }
+  ],
+  "ObservedData": [
+    {
+      "Name": "Blanchard_1982.Caffeine_iv.0.5mgkg",
+      "ExtendedProperties": [
+        {
+          "Name": "Source",
+          "Value": "C:\\Users\\gfrqb\\Desktop\\Caffeine\\Blanchard_1982.xlsx.Caffeine_iv",
+          "Type": "String"
+        },
+        {
+          "Name": "File",
+          "Value": "Blanchard_1982",
+          "Type": "String"
+        },
+        {
+          "Name": "Sheet",
+          "Value": "Caffeine_iv",
+          "Type": "String"
+        },
+        {
+          "Name": "Molecule",
+          "Value": "caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Species",
+          "Value": "Human",
+          "Type": "String"
+        },
+        {
+          "Name": "Organ",
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
+        },
+        {
+          "Name": "Compartment",
+          "Value": "Plasma",
+          "Type": "String"
+        }
+      ],
+      "Columns": [
+        {
+          "Name": "Concentration ",
+          "RelatedColumns": [
+            {
+              "Name": "Error ",
+              "QuantityInfo": {
+                "Path": "Blanchard_1982.Caffeine_iv.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Error "
+              },
+              "DataInfo": {
+                "Origin": "ObservationAuxiliary",
+                "AuxiliaryType": "ArithmeticStdDev",
+                "MolWeight": 194.2
+              },
+              "Values": [
+                1.4597161,
+                2.218009,
+                2.843602,
+                2.540285,
+                2.957346,
+                3.109005,
+                2.578199,
+                1.118484,
+                0.872038,
+                1.0616109,
+                1.2132701,
+                1.308057,
+                1.1563979,
+                1.251185,
+                1.3459721,
+                1.175356,
+                1.004739
+              ],
+              "Dimension": "Concentration (mass)",
+              "Unit": "µg/ml"
+            }
+          ],
+          "QuantityInfo": {
+            "Path": "Blanchard_1982.Caffeine_iv.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration "
+          },
+          "DataInfo": {
+            "Origin": "Observation",
+            "AuxiliaryType": "Undefined",
+            "MolWeight": 194.2
+          },
+          "Values": [
+            1.8957347,
+            3.6777253,
+            5.592417,
+            6.7867303,
+            7.71564,
+            8.796209,
+            8.815166,
+            7.2037916,
+            6.729858,
+            6.50237,
+            5.85782,
+            5.232228,
+            4.5687203,
+            3.545024,
+            2.5023699,
+            1.6872039,
+            1.1184834
+          ],
+          "Dimension": "Concentration (mass)",
+          "Unit": "mg/l"
+        }
+      ],
+      "BaseGrid": {
+        "Name": "Time ",
+        "QuantityInfo": {
+          "Path": "Blanchard_1982.Caffeine_iv|Time ",
+          "Type": "Time"
+        },
+        "DataInfo": {
+          "Origin": "BaseGrid",
+          "AuxiliaryType": "Undefined"
+        },
+        "Values": [
+          0.083333336,
+          0.16666667,
+          0.25,
+          0.33333334,
+          0.41666666,
+          0.5,
+          0.75,
+          1.0,
+          1.25,
+          1.5,
+          2.5,
+          3.5,
+          4.5,
+          6.5,
+          9.5,
+          12.5,
+          15.5
+        ],
+        "Dimension": "Time",
+        "Unit": "h"
+      }
+    },
+    {
+      "Name": "Blanchard_1982.Caffeine_po.0.5mgkg",
+      "ExtendedProperties": [
+        {
+          "Name": "Source",
+          "Value": "C:\\Users\\gfrqb\\Desktop\\Caffeine\\Blanchard_1982.xlsx.Caffeine_po",
+          "Type": "String"
+        },
+        {
+          "Name": "File",
+          "Value": "Blanchard_1982",
+          "Type": "String"
+        },
+        {
+          "Name": "Sheet",
+          "Value": "Caffeine_po",
+          "Type": "String"
+        },
+        {
+          "Name": "Molecule",
+          "Value": "caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Species",
+          "Value": "Human",
+          "Type": "String"
+        },
+        {
+          "Name": "Organ",
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
+        },
+        {
+          "Name": "Compartment",
+          "Value": "Plasma",
+          "Type": "String"
+        }
+      ],
+      "Columns": [
+        {
+          "Name": "Concentration ",
+          "RelatedColumns": [
+            {
+              "Name": "Error ",
+              "QuantityInfo": {
+                "Path": "Blanchard_1982.Caffeine_po.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Error "
+              },
+              "DataInfo": {
+                "Origin": "ObservationAuxiliary",
+                "AuxiliaryType": "ArithmeticStdDev",
+                "MolWeight": 194.2
+              },
+              "Values": [
+                3.1547422,
+                2.0965052,
+                2.076539,
+                1.1980038,
+                1.3577366,
+                1.6772046,
+                1.4775373,
+                1.717138,
+                1.497504,
+                1.21797,
+                0.97836936
+              ],
+              "Dimension": "Concentration (mass)",
+              "Unit": "µg/ml"
+            }
+          ],
+          "QuantityInfo": {
+            "Path": "Blanchard_1982.Caffeine_po.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration "
+          },
+          "DataInfo": {
+            "Origin": "Observation",
+            "AuxiliaryType": "Undefined",
+            "MolWeight": 194.2
+          },
+          "Values": [
+            6.3494177,
+            8.545757,
+            8.625624,
+            8.286189,
+            6.7687187,
+            5.9101496,
+            4.9317803,
+            3.7138102,
+            2.3560731,
+            1.4775374,
+            0.9983361
+          ],
+          "Dimension": "Concentration (mass)",
+          "Unit": "mg/l"
+        }
+      ],
+      "BaseGrid": {
+        "Name": "Time ",
+        "QuantityInfo": {
+          "Path": "Blanchard_1982.Caffeine_po|Time ",
+          "Type": "Time"
+        },
+        "DataInfo": {
+          "Origin": "BaseGrid",
+          "AuxiliaryType": "Undefined"
+        },
+        "Values": [
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          6.0,
+          9.0,
+          12.0,
+          15.0
+        ],
+        "Dimension": "Time",
+        "Unit": "h"
+      }
+    },
+    {
+      "Name": "Cysneiros_et_al.250mg",
+      "ExtendedProperties": [
+        {
+          "Name": "Source",
+          "Value": "C:\\Users\\gfrqb\\Desktop\\Caffeine\\Cysneiros_et_al-2007-Clinical_Pharmacology_&_Therapeutics.xlsx.250mg",
+          "Type": "String"
+        },
+        {
+          "Name": "File",
+          "Value": "Cysneiros_et_al-2007-Clinical_Pharmacology_&_Therapeutics",
+          "Type": "String"
+        },
+        {
+          "Name": "Sheet",
+          "Value": "250mg",
+          "Type": "String"
+        },
+        {
+          "Name": "Molecule",
+          "Value": "7.3_Caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Species",
+          "Value": "Human",
+          "Type": "String"
+        },
+        {
+          "Name": "Organ",
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
+        },
+        {
+          "Name": "Compartment",
+          "Value": "Plasma",
+          "Type": "String"
+        }
+      ],
+      "Columns": [
+        {
+          "Name": "Conc ",
+          "RelatedColumns": [
+            {
+              "Name": "Error ",
+              "QuantityInfo": {
+                "Path": "Cysneiros_et_al.250mg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Error "
+              },
+              "DataInfo": {
+                "Origin": "ObservationAuxiliary",
+                "AuxiliaryType": "ArithmeticStdDev",
+                "MolWeight": 194.2
+              },
+              "Values": [
+                0.11401425,
+                0.6840856,
+                0.48456046,
+                0.4845607,
+                0.37054634,
+                0.484561,
+                0.4845607,
+                0.48456046,
+                0.42755342,
+                0.34204292,
+                0.37054634,
+                0.1710214
+              ],
+              "Dimension": "Concentration (mass)",
+              "Unit": "µg/ml"
+            }
+          ],
+          "QuantityInfo": {
+            "Path": "Cysneiros_et_al.250mg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Conc "
+          },
+          "DataInfo": {
+            "Origin": "Observation",
+            "AuxiliaryType": "Undefined",
+            "MolWeight": 194.2
+          },
+          "Values": [
+            0.25653207,
+            3.135392,
+            4.8741093,
+            4.3610454,
+            4.389549,
+            4.646081,
+            4.190024,
+            3.8764846,
+            3.6199524,
+            3.249406,
+            2.6508315,
+            0.6270784
+          ],
+          "Dimension": "Concentration (mass)",
+          "Unit": "mg/l"
+        }
+      ],
+      "BaseGrid": {
+        "Name": "Time ",
+        "QuantityInfo": {
+          "Path": "Cysneiros_et_al-2007-Clinical_Pharmacology_&_Therapeutics.250mg|Time ",
+          "Type": "Time"
+        },
+        "DataInfo": {
+          "Origin": "BaseGrid",
+          "AuxiliaryType": "Undefined"
+        },
+        "Values": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          8.0,
+          24.0
+        ],
+        "Dimension": "Time",
+        "Unit": "h"
+      }
+    },
+    {
+      "Name": "Cysneiros_et_al.500mg",
+      "ExtendedProperties": [
+        {
+          "Name": "Source",
+          "Value": "C:\\Users\\gfrqb\\Desktop\\Caffeine\\Cysneiros_et_al-2007-Clinical_Pharmacology_&_Therapeutics.xlsx.500mg",
+          "Type": "String"
+        },
+        {
+          "Name": "File",
+          "Value": "Cysneiros_et_al-2007-Clinical_Pharmacology_&_Therapeutics",
+          "Type": "String"
+        },
+        {
+          "Name": "Sheet",
+          "Value": "500mg",
+          "Type": "String"
+        },
+        {
+          "Name": "Molecule",
+          "Value": "7.3_Caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Species",
+          "Value": "Human",
+          "Type": "String"
+        },
+        {
+          "Name": "Organ",
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
+        },
+        {
+          "Name": "Compartment",
+          "Value": "Plasma",
+          "Type": "String"
+        }
+      ],
+      "Columns": [
+        {
+          "Name": "Conc ",
+          "RelatedColumns": [
+            {
+              "Name": "Error ",
+              "QuantityInfo": {
+                "Path": "Cysneiros_et_al.500mg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Error "
+              },
+              "DataInfo": {
+                "Origin": "ObservationAuxiliary",
+                "AuxiliaryType": "ArithmeticStdDev",
+                "MolWeight": 194.2
+              },
+              "Values": [
+                0.34285715,
+                0.97142845,
+                1.0,
+                0.94285774,
+                0.91428566,
+                1.1142855,
+                0.88571453,
+                0.91428566,
+                0.97142845,
+                0.91428566,
+                0.71428585,
+                0.31428564
+              ],
+              "Dimension": "Concentration (mass)",
+              "Unit": "µg/ml"
+            }
+          ],
+          "QuantityInfo": {
+            "Path": "Cysneiros_et_al.500mg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Conc "
+          },
+          "DataInfo": {
+            "Origin": "Observation",
+            "AuxiliaryType": "Undefined",
+            "MolWeight": 194.2
+          },
+          "Values": [
+            0.42857143,
+            7.4,
+            10.0,
+            10.2,
+            10.428572,
+            10.6,
+            10.342857,
+            9.0,
+            7.4,
+            7.0,
+            5.7714286,
+            1.2
+          ],
+          "Dimension": "Concentration (mass)",
+          "Unit": "mg/l"
+        }
+      ],
+      "BaseGrid": {
+        "Name": "Time ",
+        "QuantityInfo": {
+          "Path": "Cysneiros_et_al-2007-Clinical_Pharmacology_&_Therapeutics.500mg|Time ",
+          "Type": "Time"
+        },
+        "DataInfo": {
+          "Origin": "BaseGrid",
+          "AuxiliaryType": "Undefined"
+        },
+        "Values": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          8.0,
+          24.0
+        ],
+        "Dimension": "Time",
+        "Unit": "h"
+      }
+    },
+    {
+      "Name": "Kaplan_et_al-1997.250mg",
+      "ExtendedProperties": [
+        {
+          "Name": "Source",
+          "Value": "C:\\Users\\gfrqb\\Desktop\\Caffeine\\Kaplan_et_al-1997-The_Journal_of_Clinical_Pharmacology.xlsx.250mg",
+          "Type": "String"
+        },
+        {
+          "Name": "File",
+          "Value": "Kaplan_et_al-1997-The_Journal_of_Clinical_Pharmacology",
+          "Type": "String"
+        },
+        {
+          "Name": "Sheet",
+          "Value": "250mg",
+          "Type": "String"
+        },
+        {
+          "Name": "Molecule",
+          "Value": "7.3_Caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Species",
+          "Value": "Human",
+          "Type": "String"
+        },
+        {
+          "Name": "Organ",
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
+        },
+        {
+          "Name": "Compartment",
+          "Value": "Plasma",
+          "Type": "String"
+        }
+      ],
+      "Columns": [
+        {
+          "Name": "Concentration ",
+          "QuantityInfo": {
+            "Path": "Kaplan_et_al-1997.250mg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration "
+          },
+          "DataInfo": {
+            "Origin": "Observation",
+            "AuxiliaryType": "Undefined",
+            "MolWeight": 194.2
+          },
+          "Values": [
+            1.7448379,
+            6.6122713,
+            6.217936,
+            5.9073477,
+            5.442353,
+            5.0139594,
+            4.6192865,
+            4.1693425,
+            3.4670038,
+            2.942677,
+            2.422025,
+            1.9134262
+          ],
+          "Dimension": "Concentration (mass)",
+          "Unit": "mg/l"
+        }
+      ],
+      "BaseGrid": {
+        "Name": "Time ",
+        "QuantityInfo": {
+          "Path": "Kaplan_et_al-1997-The_Journal_of_Clinical_Pharmacology.250mg|Time ",
+          "Type": "Time"
+        },
+        "DataInfo": {
+          "Origin": "BaseGrid",
+          "AuxiliaryType": "Undefined"
+        },
+        "Values": [
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.5,
+          1.9999999,
+          2.5,
+          3.0,
+          4.0,
+          5.0,
+          5.9999995,
+          7.9999995
+        ],
+        "Dimension": "Time",
+        "Unit": "h"
+      }
+    },
+    {
+      "Name": "Kaplan_et_al-1997.500mg",
+      "ExtendedProperties": [
+        {
+          "Name": "Source",
+          "Value": "C:\\Users\\gfrqb\\Desktop\\Caffeine\\Kaplan_et_al-1997-The_Journal_of_Clinical_Pharmacology.xlsx.500mg",
+          "Type": "String"
+        },
+        {
+          "Name": "File",
+          "Value": "Kaplan_et_al-1997-The_Journal_of_Clinical_Pharmacology",
+          "Type": "String"
+        },
+        {
+          "Name": "Sheet",
+          "Value": "500mg",
+          "Type": "String"
+        },
+        {
+          "Name": "Molecule",
+          "Value": "7.3_Caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Species",
+          "Value": "Human",
+          "Type": "String"
+        },
+        {
+          "Name": "Organ",
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
+        },
+        {
+          "Name": "Compartment",
+          "Value": "Plasma",
+          "Type": "String"
+        }
+      ],
+      "Columns": [
+        {
+          "Name": "Concentration ",
+          "QuantityInfo": {
+            "Path": "Kaplan_et_al-1997.500mg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration "
+          },
+          "DataInfo": {
+            "Origin": "Observation",
+            "AuxiliaryType": "Undefined",
+            "MolWeight": 194.2
+          },
+          "Values": [
+            9.084968,
+            16.127409,
+            14.556511,
+            13.971861,
+            12.229108,
+            10.486576,
+            9.86119,
+            9.661129,
+            7.9517713,
+            6.6122713,
+            5.9073477,
+            4.5721893
+          ],
+          "Dimension": "Concentration (mass)",
+          "Unit": "mg/l"
+        }
+      ],
+      "BaseGrid": {
+        "Name": "Time ",
+        "QuantityInfo": {
+          "Path": "Kaplan_et_al-1997-The_Journal_of_Clinical_Pharmacology.500mg|Time ",
+          "Type": "Time"
+        },
+        "DataInfo": {
+          "Origin": "BaseGrid",
+          "AuxiliaryType": "Undefined"
+        },
+        "Values": [
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.5,
+          1.9999999,
+          2.5,
+          3.0,
+          4.0,
+          5.0,
+          5.9999995,
+          7.9999995
+        ],
+        "Dimension": "Time",
+        "Unit": "h"
+      }
+    },
+    {
+      "Name": "Maish_et_al-1996.Caffeine.3.3mgkg.1",
+      "ExtendedProperties": [
+        {
+          "Name": "Source",
+          "Value": "C:\\Users\\gfrqb\\Desktop\\Caffeine\\Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.xlsx.Caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "File",
+          "Value": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy",
+          "Type": "String"
+        },
+        {
+          "Name": "Sheet",
+          "Value": "Caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Molecule",
+          "Value": "caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Species",
+          "Value": "Human",
+          "Type": "String"
+        },
+        {
+          "Name": "Organ",
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
+        },
+        {
+          "Name": "Compartment",
+          "Value": "Plasma",
+          "Type": "String"
+        }
+      ],
+      "Columns": [
+        {
+          "Name": "Concentration",
+          "QuantityInfo": {
+            "Path": "Maish_et_al-1996.Caffeine.3.3mgkg.1|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration"
+          },
+          "DataInfo": {
+            "Origin": "Observation",
+            "AuxiliaryType": "Undefined",
+            "MolWeight": 194.2
+          },
+          "Values": [
+            4.428571,
+            4.935065,
+            4.844156,
+            4.064935,
+            2.961039,
+            2.2987013,
+            1.4805195,
+            0.35064936
+          ],
+          "Dimension": "Concentration (mass)",
+          "Unit": "mg/l"
+        }
+      ],
+      "BaseGrid": {
+        "Name": "Time",
+        "QuantityInfo": {
+          "Path": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|Time",
+          "Type": "Time"
+        },
+        "DataInfo": {
+          "Origin": "BaseGrid",
+          "AuxiliaryType": "Undefined"
+        },
+        "Values": [
+          0.5,
+          1.0,
+          2.0,
+          4.0,
+          6.0,
+          8.0,
+          12.0,
+          24.0
+        ],
+        "Dimension": "Time",
+        "Unit": "h"
+      }
+    },
+    {
+      "Name": "Maish_et_al-1996.Caffeine.3.3mgkg.2",
+      "ExtendedProperties": [
+        {
+          "Name": "Source",
+          "Value": "C:\\Users\\gfrqb\\Desktop\\Caffeine\\Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.xlsx.Caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "File",
+          "Value": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy",
+          "Type": "String"
+        },
+        {
+          "Name": "Sheet",
+          "Value": "Caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Molecule",
+          "Value": "caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Species",
+          "Value": "Human",
+          "Type": "String"
+        },
+        {
+          "Name": "Organ",
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
+        },
+        {
+          "Name": "Compartment",
+          "Value": "Plasma",
+          "Type": "String"
+        }
+      ],
+      "Columns": [
+        {
+          "Name": "Concentration(1)",
+          "QuantityInfo": {
+            "Path": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration(1)"
+          },
+          "DataInfo": {
+            "Origin": "Observation",
+            "AuxiliaryType": "Undefined",
+            "MolWeight": 194.2
+          },
+          "Values": [
+            4.766234,
+            6.233766,
+            5.090909,
+            3.4675324,
+            3.3376622,
+            2.831169,
+            1.4935066,
+            0.19480519
+          ],
+          "Dimension": "Concentration (mass)",
+          "Unit": "mg/l"
+        }
+      ],
+      "BaseGrid": {
+        "Name": "Time",
+        "QuantityInfo": {
+          "Path": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|Time",
+          "Type": "Time"
+        },
+        "DataInfo": {
+          "Origin": "BaseGrid",
+          "AuxiliaryType": "Undefined"
+        },
+        "Values": [
+          0.5,
+          1.0,
+          2.0,
+          4.0,
+          6.0,
+          8.0,
+          12.0,
+          24.0
+        ],
+        "Dimension": "Time",
+        "Unit": "h"
+      }
+    },
+    {
+      "Name": "Maish_et_al-1996.Caffeine.3.3mgkg.3",
+      "ExtendedProperties": [
+        {
+          "Name": "Source",
+          "Value": "C:\\Users\\gfrqb\\Desktop\\Caffeine\\Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.xlsx.Caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "File",
+          "Value": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy",
+          "Type": "String"
+        },
+        {
+          "Name": "Sheet",
+          "Value": "Caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Molecule",
+          "Value": "caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Species",
+          "Value": "Human",
+          "Type": "String"
+        },
+        {
+          "Name": "Organ",
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
+        },
+        {
+          "Name": "Compartment",
+          "Value": "Plasma",
+          "Type": "String"
+        }
+      ],
+      "Columns": [
+        {
+          "Name": "Concentration(2)",
+          "QuantityInfo": {
+            "Path": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration(2)"
+          },
+          "DataInfo": {
+            "Origin": "Observation",
+            "AuxiliaryType": "Undefined",
+            "MolWeight": 194.2
+          },
+          "Values": [
+            4.987013,
+            5.4805193,
+            4.337662,
+            3.6623375,
+            2.6753247,
+            2.2077923,
+            1.3506494,
+            0.27272728
+          ],
+          "Dimension": "Concentration (mass)",
+          "Unit": "mg/l"
+        }
+      ],
+      "BaseGrid": {
+        "Name": "Time",
+        "QuantityInfo": {
+          "Path": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|Time",
+          "Type": "Time"
+        },
+        "DataInfo": {
+          "Origin": "BaseGrid",
+          "AuxiliaryType": "Undefined"
+        },
+        "Values": [
+          0.5,
+          1.0,
+          2.0,
+          4.0,
+          6.0,
+          8.0,
+          12.0,
+          24.0
+        ],
+        "Dimension": "Time",
+        "Unit": "h"
+      }
+    },
+    {
+      "Name": "Wahlländer_1989_IV_3mgkg",
+      "ExtendedProperties": [
+        {
+          "Name": "Source",
+          "Value": "C:\\Users\\gfrqb\\Desktop\\Caffeine\\Wahlländer_1989_IV.xlsx.3mgKg",
+          "Type": "String"
+        },
+        {
+          "Name": "File",
+          "Value": "Wahlländer_1989_IV",
+          "Type": "String"
+        },
+        {
+          "Name": "Sheet",
+          "Value": "3mgKg",
+          "Type": "String"
+        },
+        {
+          "Name": "Molecule",
+          "Value": "7.3_Caffeine",
+          "Type": "String"
+        },
+        {
+          "Name": "Species",
+          "Value": "Human",
+          "Type": "String"
+        },
+        {
+          "Name": "Organ",
+          "Value": "Peripheral Venous Blood",
+          "Type": "String"
+        },
+        {
+          "Name": "Compartment",
+          "Value": "Plasma",
+          "Type": "String"
+        }
+      ],
+      "Columns": [
+        {
+          "Name": "Conc ",
+          "QuantityInfo": {
+            "Path": "Wahlländer_1989_IV_3mgkg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Conc "
+          },
+          "DataInfo": {
+            "Origin": "Observation",
+            "AuxiliaryType": "Undefined",
+            "MolWeight": 194.2
+          },
+          "Values": [
+            22.521431,
+            19.996939,
+            17.508812,
+            15.987222,
+            12.001837,
+            9.971531,
+            7.779312
+          ],
+          "Dimension": "Concentration (molar)",
+          "Unit": "µmol/l"
+        }
+      ],
+      "BaseGrid": {
+        "Name": "Time ",
+        "QuantityInfo": {
+          "Path": "Wahlländer_1989_IV|Time ",
+          "Type": "Time"
+        },
+        "DataInfo": {
+          "Origin": "BaseGrid",
+          "AuxiliaryType": "Undefined"
+        },
+        "Values": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          6.0,
+          8.0,
+          10.0
+        ],
+        "Dimension": "Time",
+        "Unit": "h"
+      }
+    }
+  ],
+  "ObservedDataClassifications": [
+    {
+      "Name": "IV",
+      "Classifiables": [
+        "Blanchard_1982.Caffeine_iv.0.5mgkg",
+        "Wahlländer_1989_IV_3mgkg"
+      ]
+    },
+    {
+      "Name": "PO",
+      "Classifiables": [
+        "Blanchard_1982.Caffeine_po.0.5mgkg",
+        "Cysneiros_et_al.250mg",
+        "Cysneiros_et_al.500mg",
+        "Kaplan_et_al-1997.250mg",
+        "Kaplan_et_al-1997.500mg",
+        "Maish_et_al-1996.Caffeine.3.3mgkg.1",
+        "Maish_et_al-1996.Caffeine.3.3mgkg.2",
+        "Maish_et_al-1996.Caffeine.3.3mgkg.3"
+      ]
+    }
+  ],
+  "SimulationClassifications": [
+    {
+      "Name": "IV",
+      "Classifiables": [
+        "Caffeine IV infusion 3 mg per KG",
+        "Caffeine IV infusion 5 mg per KG"
+      ]
+    },
+    {
+      "Name": "PO",
+      "Classifiables": [
+        "Caffeine PO 250 mg",
+        "Caffeine PO 500 mg",
+        "Caffeine PO wgt 3 mg per kg",
+        "Caffeine PO wgt 5 mg per KG"
       ]
     }
   ]
