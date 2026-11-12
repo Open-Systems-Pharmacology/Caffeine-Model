@@ -166,7 +166,7 @@
       "PkaTypes": [
         {
           "Type": "Base",
-          "Pka": 0.8
+          "Pka": 0.7
         }
       ],
       "Processes": [
@@ -688,7 +688,7 @@
             {
               "Name": "Blanchard_1982.Caffeine_iv.0.5mgkg-caffeine-Peripheral Venous Blood-Plasma-Concentration ",
               "X": "Blanchard_1982.Caffeine_iv|Time ",
-              "Y": "Blanchard_1982.Caffeine_iv.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration ",
+              "Y": "Blanchard_1982.Caffeine_iv.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration ",
               "CurveOptions": {
                 "Color": "#0000FF",
                 "LegendIndex": 2,
@@ -1239,7 +1239,7 @@
             {
               "Name": "Maish_et_al-1996.Caffeine.3.3mgkg.1-caffeine-Peripheral Venous Blood-Plasma-Concentration",
               "X": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|Time",
-              "Y": "Maish_et_al-1996.Caffeine.3.3mgkg.1|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration",
+              "Y": "Maish_et_al-1996.Caffeine.3.3mgkg.1|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration",
               "CurveOptions": {
                 "Color": "#0000FF",
                 "LegendIndex": 2,
@@ -1248,9 +1248,9 @@
               }
             },
             {
-              "Name": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg-caffeine-Peripheral Venous Blood-Plasma-Concentration(1)",
+              "Name": "Maish_et_al-1996.Caffeine.3.3mgkg.2-Caffeine-Peripheral Venous Blood-Plasma-Concentration",
               "X": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|Time",
-              "Y": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration(1)",
+              "Y": "Maish_et_al-1996.Caffeine.3.3mgkg.2|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration",
               "CurveOptions": {
                 "Color": "#008000",
                 "LegendIndex": 3,
@@ -1259,34 +1259,12 @@
               }
             },
             {
-              "Name": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg-caffeine-Peripheral Venous Blood-Plasma-Concentration(2)",
+              "Name": "Maish_et_al-1996.Caffeine.3.3mgkg.3-Caffeine-Peripheral Venous Blood-Plasma-Concentration",
               "X": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|Time",
-              "Y": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration(2)",
+              "Y": "Maish_et_al-1996.Caffeine.3.3mgkg.3|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration",
               "CurveOptions": {
                 "Color": "#FF00FF",
                 "LegendIndex": 4,
-                "LineStyle": "None",
-                "Symbol": "Circle"
-              }
-            },
-            {
-              "Name": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg-caffeine-Peripheral Venous Blood-Plasma-Concentration(1)",
-              "X": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|Time",
-              "Y": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration(1)",
-              "CurveOptions": {
-                "Color": "#FF0000",
-                "LegendIndex": 5,
-                "LineStyle": "None",
-                "Symbol": "Circle"
-              }
-            },
-            {
-              "Name": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg-caffeine-Peripheral Venous Blood-Plasma-Concentration(2)",
-              "X": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|Time",
-              "Y": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration(2)",
-              "CurveOptions": {
-                "Color": "#0000FF",
-                "LegendIndex": 6,
                 "LineStyle": "None",
                 "Symbol": "Circle"
               }
@@ -1460,7 +1438,7 @@
             {
               "Name": "Blanchard_1982.Caffeine_po.0.5mgkg-caffeine-Peripheral Venous Blood-Plasma-Concentration ",
               "X": "Blanchard_1982.Caffeine_po|Time ",
-              "Y": "Blanchard_1982.Caffeine_po.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration ",
+              "Y": "Blanchard_1982.Caffeine_po.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration ",
               "CurveOptions": {
                 "Color": "#0000FF",
                 "LegendIndex": 2,
@@ -1544,7 +1522,7 @@
             {
               "Name": "Error ",
               "QuantityInfo": {
-                "Path": "Blanchard_1982.Caffeine_iv.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Error "
+                "Path": "Blanchard_1982.Caffeine_iv.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Error "
               },
               "DataInfo": {
                 "Origin": "ObservationAuxiliary",
@@ -1575,7 +1553,7 @@
             }
           ],
           "QuantityInfo": {
-            "Path": "Blanchard_1982.Caffeine_iv.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration "
+            "Path": "Blanchard_1982.Caffeine_iv.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration "
           },
           "DataInfo": {
             "Origin": "Observation",
@@ -1684,7 +1662,7 @@
             {
               "Name": "Error ",
               "QuantityInfo": {
-                "Path": "Blanchard_1982.Caffeine_po.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Error "
+                "Path": "Blanchard_1982.Caffeine_po.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Error "
               },
               "DataInfo": {
                 "Origin": "ObservationAuxiliary",
@@ -1709,7 +1687,7 @@
             }
           ],
           "QuantityInfo": {
-            "Path": "Blanchard_1982.Caffeine_po.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration "
+            "Path": "Blanchard_1982.Caffeine_po.0.5mgkg|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration "
           },
           "DataInfo": {
             "Origin": "Observation",
@@ -2245,7 +2223,7 @@
         {
           "Name": "Concentration",
           "QuantityInfo": {
-            "Path": "Maish_et_al-1996.Caffeine.3.3mgkg.1|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration"
+            "Path": "Maish_et_al-1996.Caffeine.3.3mgkg.1|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration"
           },
           "DataInfo": {
             "Origin": "Observation",
@@ -2331,9 +2309,9 @@
       ],
       "Columns": [
         {
-          "Name": "Concentration(1)",
+          "Name": "Concentration",
           "QuantityInfo": {
-            "Path": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration(1)"
+            "Path": "Maish_et_al-1996.Caffeine.3.3mgkg.2|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration"
           },
           "DataInfo": {
             "Origin": "Observation",
@@ -2419,9 +2397,9 @@
       ],
       "Columns": [
         {
-          "Name": "Concentration(2)",
+          "Name": "Concentration",
           "QuantityInfo": {
-            "Path": "Maish_et_al-1996-Pharmacotherapy__The_Journal_of_Human_Pharmacology_and_Drug_Therapy.Caffeine.3.3mgkg|ObservedData|Peripheral Venous Blood|Plasma|caffeine|Concentration(2)"
+            "Path": "Maish_et_al-1996.Caffeine.3.3mgkg.3|ObservedData|Peripheral Venous Blood|Plasma|Caffeine|Concentration"
           },
           "DataInfo": {
             "Origin": "Observation",

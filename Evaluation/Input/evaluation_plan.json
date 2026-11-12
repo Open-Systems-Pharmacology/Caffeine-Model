@@ -123,32 +123,32 @@
             {
                 "Project": "Caffeine",
                 "Simulation": "Caffeine IV infusion 3 mg per KG",
-                "SectionReference": "ct-profiles"
+                "SectionReference": "ct-profiles-iv"
             },
             {
                 "Project": "Caffeine",
                 "Simulation": "Caffeine IV infusion 5 mg per KG",
-                "SectionReference": "ct-profiles"
+                "SectionReference": "ct-profiles-iv"
             },
             {
                 "Project": "Caffeine",
                 "Simulation": "Caffeine PO 250 mg",
-                "SectionReference": "ct-profiles"
+                "SectionReference": "ct-profiles-po"
             },
             {
                 "Project": "Caffeine",
                 "Simulation": "Caffeine PO 500 mg",
-                "SectionReference": "ct-profiles"
+                "SectionReference": "ct-profiles-po"
             },
             {
                 "Project": "Caffeine",
                 "Simulation": "Caffeine PO wgt 3 mg per kg",
-                "SectionReference": "ct-profiles"
+                "SectionReference": "ct-profiles-po"
             },
             {
                 "Project": "Caffeine",
                 "Simulation": "Caffeine PO wgt 5 mg per KG",
-                "SectionReference": "ct-profiles"
+                "SectionReference": "ct-profiles-po"
             }
         ],
         "GOFMergedPlots": [
@@ -277,6 +277,7 @@
         {
             "Reference": "methods",
             "Title": "Methods",
+            "Content": "Content/Section2_Methods.md",
             "Sections": [
                 {
                     "Reference": "modeling-strategy",
@@ -313,14 +314,26 @@
                 {
                     "Reference": "ct-profiles",
                     "Title": "Concentration-Time Profiles",
-                    "Content": "Content/Concentration_time_profiles.md"
+                    "Content": "Content/Concentration_time_profiles.md",
+                    "Sections": [
+                        {
+                            "Reference": "ct-profiles-iv",
+                            "Title": "Intravenous administration",
+                            "Content": "Content/Concentration_time_profiles_iv.md"
+                        },
+                        {
+                            "Reference": "ct-profiles-po",
+                            "Title": "Oral administration",
+                            "Content": "Content/Concentration_time_profiles_po.md"
+                        }
+                    ]
                 }
             ]
         },
         {
             "Reference": "conclusion",
             "Title": "Conclusion",
-            "Content": "Content/Conclusion.md"
+            "Content": "Content/Section4_Conclusion.md"
         },
         {
             "Reference": "main-references",
