@@ -1,0 +1,529 @@
+{
+  "Name": "Ethinylestradiol-Caffeine-DDI",
+  "Version": 81,
+  "ApplicationName": "PK-Sim",
+  "ExpressionProfiles": [
+    {
+      "Type": "Enzyme",
+      "Species": "Human",
+      "Molecule": "CYP1A2",
+      "Category": "European female",
+      "Parameters": [
+        {
+          "Path": "CYP1A2|Reference concentration",
+          "Value": 1.8,
+          "Unit": "µmol/l",
+          "ValueOrigin": {}
+        },
+        {
+          "Path": "CYP1A2|t1/2 (intestine)",
+          "Value": 23.0,
+          "Unit": "h",
+          "ValueOrigin": {}
+        },
+        {
+          "Path": "CYP1A2|t1/2 (liver)",
+          "Value": 39.0,
+          "Unit": "h",
+          "ValueOrigin": {}
+        },
+        {
+          "Path": "Organism|Gonads|Intracellular|CYP1A2|Relative expression",
+          "Value": 0.00029559748428,
+          "ValueOrigin": {}
+        },
+        {
+          "Path": "Organism|Kidney|Intracellular|CYP1A2|Relative expression",
+          "Value": 4.4025157233E-06,
+          "ValueOrigin": {}
+        },
+        {
+          "Path": "Organism|Liver|Pericentral|Intracellular|CYP1A2|Relative expression",
+          "Value": 1.0,
+          "ValueOrigin": {}
+        },
+        {
+          "Path": "Organism|Liver|Periportal|Intracellular|CYP1A2|Relative expression",
+          "Value": 1.0,
+          "ValueOrigin": {}
+        },
+        {
+          "Path": "Organism|Lung|Intracellular|CYP1A2|Relative expression",
+          "Value": 2.4947589099E-05,
+          "ValueOrigin": {}
+        }
+      ],
+      "Localization": "Intracellular, BloodCellsIntracellular, VascEndosome",
+      "Ontogeny": {
+        "Name": "CYP1A2"
+      }
+    }
+  ],
+  "Individuals": [
+    {
+      "Name": "European female",
+      "Seed": 603504375,
+      "OriginData": {
+        "CalculationMethods": [
+          "SurfaceAreaPlsInt_VAR1",
+          "Body surface area - Mosteller"
+        ],
+        "Species": "Human",
+        "Population": "European_ICRP_2002",
+        "Gender": "FEMALE",
+        "Age": {
+          "Value": 30.0,
+          "Unit": "year(s)"
+        }
+      },
+      "ExpressionProfiles": [
+        "CYP1A2|Human|European female"
+      ]
+    }
+  ],
+  "Compounds": [
+    {
+      "Name": "Caffeine",
+      "IsSmallMolecule": true,
+      "PlasmaProteinBindingPartner": "Albumin",
+      "Lipophilicity": [
+        {
+          "Name": "DrugBank",
+          "Parameters": [
+            {
+              "Name": "Lipophilicity",
+              "Value": -0.07,
+              "Unit": "Log Units",
+              "ValueOrigin": {
+                "Source": "Publication",
+                "Method": "Unknown",
+                "Description": "Hansch, C., Leo, A., D. Hoekman. Exploring QSAR - Hydrophobic, Electronic, and Steric Constants. Washington, DC: American Chemical Society., 1995., p. 44"
+              }
+            }
+          ]
+        }
+      ],
+      "FractionUnbound": [
+        {
+          "Name": "Lelo et al. 1986",
+          "Species": "Human",
+          "Parameters": [
+            {
+              "Name": "Fraction unbound (plasma, reference value)",
+              "Value": 0.7,
+              "ValueOrigin": {
+                "Source": "Publication",
+                "Method": "Unknown",
+                "Description": "Lelo et al. 1986"
+              }
+            }
+          ]
+        }
+      ],
+      "Solubility": [
+        {
+          "Name": "Water solubility",
+          "Parameters": [
+            {
+              "Name": "Solubility at reference pH",
+              "Value": 21600.0,
+              "Unit": "mg/l",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Reference pH",
+              "Value": 7.0,
+              "ValueOrigin": {}
+            }
+          ]
+        }
+      ],
+      "IntestinalPermeability": [
+        {
+          "Name": "Caffeine_human_PO",
+          "IsDefault": false,
+          "Parameters": [
+            {
+              "Name": "Specific intestinal permeability (transcellular)",
+              "Value": 2.972939024E-07,
+              "Unit": "cm/s",
+              "ValueOrigin": {}
+            }
+          ]
+        },
+        {
+          "Name": "Caffeine_mouse_PO",
+          "IsDefault": false,
+          "Parameters": [
+            {
+              "Name": "Specific intestinal permeability (transcellular)",
+              "Value": 1.1891756096E-06,
+              "Unit": "cm/s",
+              "ValueOrigin": {}
+            }
+          ]
+        },
+        {
+          "Name": "fitted",
+          "IsDefault": false,
+          "Parameters": [
+            {
+              "Name": "Specific intestinal permeability (transcellular)",
+              "Value": 3.03E-06,
+              "Unit": "dm/min",
+              "ValueOrigin": {
+                "Source": "ParameterIdentification",
+                "Method": "ParameterIdentification"
+              }
+            }
+          ]
+        }
+      ],
+      "PkaTypes": [
+        {
+          "Type": "Base",
+          "Pka": 0.8
+        }
+      ],
+      "Processes": [
+        {
+          "InternalName": "MetabolizationLiverMicrosomes_MM",
+          "DataSource": "MM",
+          "Molecule": "CYP1A2",
+          "Parameters": [
+            {
+              "Name": "In vitro Vmax for liver microsomes",
+              "Value": 109.0,
+              "Unit": "pmol/min/mg mic. protein",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Km",
+              "Value": 14.7,
+              "Unit": "µmol/l",
+              "ValueOrigin": {}
+            }
+          ]
+        },
+        {
+          "InternalName": "KidneyClearance",
+          "DataSource": "Birkett and Miners 1991",
+          "Species": "Human",
+          "Parameters": [
+            {
+              "Name": "Fraction unbound (experiment)",
+              "Value": 0.7,
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Plasma clearance",
+              "Value": 0.01033051,
+              "Unit": "ml/min/kg",
+              "ValueOrigin": {}
+            }
+          ]
+        }
+      ],
+      "CalculationMethods": [
+        "Cellular partition coefficient method - PK-Sim Standard",
+        "Cellular permeability - PK-Sim Standard"
+      ],
+      "Parameters": [
+        {
+          "Name": "Molecular weight",
+          "Value": 194.2,
+          "Unit": "g/mol",
+          "ValueOrigin": {}
+        }
+      ],
+      "Description": "Version 1.1"
+    }
+  ],
+  "Formulations": [
+    {
+      "Name": "Particle dissolution",
+      "FormulationType": "Formulation_Particles",
+      "Parameters": [
+        {
+          "Name": "Thickness (unstirred water layer)",
+          "Value": 20.0,
+          "Unit": "µm",
+          "ValueOrigin": {
+            "Id": 32,
+            "Source": "Publication",
+            "Description": "Willmann S, Thelen K, Becker C, et al. Mechanism-based prediction of particle size-dependent dissolution and absorption: cilostazol pharmacokinetics in dogs. Eur J Pharm Biopharm. 2010 Sep;76(1):83-94 https://doi.org/10.1016/j.ejpb.2010.06.003"
+          }
+        },
+        {
+          "Name": "Type of particle size distribution",
+          "Value": 0.0,
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "Particle radius (mean)",
+          "Value": 10.0,
+          "Unit": "µm",
+          "ValueOrigin": {}
+        },
+        {
+          "Name": "Thickness limit (unstirred water layer)",
+          "Value": 0.003,
+          "Unit": "cm",
+          "ValueOrigin": {
+            "Id": 119,
+            "Source": "Publication",
+            "Description": "Paul Vrenken, Maria Vertzoni, Sebastian Frechen, Juri Solodenko, Michaela Meyer, Uwe Muenster, André Dallmann. Development of a novel physiologically based biopharmaceutics modeling (PBBM) framework using the open systems pharmacology suite, part 2: in vivo pharmacokinetic modeling of vericiguat. Eur J Pharm Sci. 2025 Sep 1:212:107189. doi: 10.1016/j.ejps.2025.107189"
+          }
+        },
+        {
+          "Name": "Use Hydrodynamic Model",
+          "Value": 1.0,
+          "ValueOrigin": {
+            "Id": 119,
+            "Source": "Publication",
+            "Description": "Paul Vrenken, Maria Vertzoni, Sebastian Frechen, Juri Solodenko, Michaela Meyer, Uwe Muenster, André Dallmann. Development of a novel physiologically based biopharmaceutics modeling (PBBM) framework using the open systems pharmacology suite, part 2: in vivo pharmacokinetic modeling of vericiguat. Eur J Pharm Sci. 2025 Sep 1:212:107189. doi: 10.1016/j.ejps.2025.107189"
+          }
+        },
+        {
+          "Name": "Use Effective Diffusion",
+          "Value": 0.0,
+          "ValueOrigin": {
+            "Id": 119,
+            "Source": "Publication",
+            "Description": "Paul Vrenken, Maria Vertzoni, Sebastian Frechen, Juri Solodenko, Michaela Meyer, Uwe Muenster, André Dallmann. Development of a novel physiologically based biopharmaceutics modeling (PBBM) framework using the open systems pharmacology suite, part 2: in vivo pharmacokinetic modeling of vericiguat. Eur J Pharm Sci. 2025 Sep 1:212:107189. doi: 10.1016/j.ejps.2025.107189"
+          }
+        },
+        {
+          "Name": "Use Hintz-Johnson",
+          "Value": 1.0,
+          "ValueOrigin": {
+            "Id": 119,
+            "Source": "Publication",
+            "Description": "Paul Vrenken, Maria Vertzoni, Sebastian Frechen, Juri Solodenko, Michaela Meyer, Uwe Muenster, André Dallmann. Development of a novel physiologically based biopharmaceutics modeling (PBBM) framework using the open systems pharmacology suite, part 2: in vivo pharmacokinetic modeling of vericiguat. Eur J Pharm Sci. 2025 Sep 1:212:107189. doi: 10.1016/j.ejps.2025.107189"
+          }
+        }
+      ]
+    }
+  ],
+  "Protocols": [
+    {
+      "Name": "Caffeine 200mg on Day 20+30min",
+      "DosingInterval": "Single",
+      "Schemas": [
+        {
+          "Name": "Schema 1",
+          "SchemaItems": [
+            {
+              "Name": "Schema Item 1",
+              "ApplicationType": "Oral",
+              "FormulationKey": "Formulation",
+              "Parameters": [
+                {
+                  "Name": "Start time",
+                  "Value": 0.0,
+                  "Unit": "h",
+                  "ValueOrigin": {}
+                },
+                {
+                  "Name": "InputDose",
+                  "Value": 200.0,
+                  "Unit": "mg",
+                  "ValueOrigin": {}
+                },
+                {
+                  "Name": "Volume of water/body weight",
+                  "Value": 3.5,
+                  "Unit": "ml/kg",
+                  "ValueOrigin": {}
+                }
+              ]
+            }
+          ],
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 480.5,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "NumberOfRepetitions",
+              "Value": 1.0,
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "TimeBetweenRepetitions",
+              "Value": 0.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            }
+          ]
+        }
+      ],
+      "TimeUnit": "h"
+    }
+  ],
+  "Simulations": [
+    {
+      "Name": "Caffeine 200mg po",
+      "Model": "4Comp",
+      "Solver": {},
+      "OutputSchema": [
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 0.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Resolution",
+              "Value": 20.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        },
+        {
+          "Parameters": [
+            {
+              "Name": "Start time",
+              "Value": 2.0,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "End time",
+              "Value": 504.5,
+              "Unit": "h",
+              "ValueOrigin": {}
+            },
+            {
+              "Name": "Resolution",
+              "Value": 4.0,
+              "Unit": "pts/h",
+              "ValueOrigin": {}
+            }
+          ]
+        }
+      ],
+      "Parameters": [
+        {
+          "Path": "Events|Caffeine 200mg on Day 20+30min|Particle dissolution|Application_1|ProtocolSchemaItem|Volume of water/body weight",
+          "Value": 3.5,
+          "Unit": "ml/kg",
+          "ValueOrigin": {}
+        }
+      ],
+      "OutputSelections": [
+        "Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)"
+      ],
+      "Individual": "European female",
+      "Compounds": [
+        {
+          "Name": "Caffeine",
+          "CalculationMethods": [
+            "Cellular partition coefficient method - PK-Sim Standard",
+            "Cellular permeability - PK-Sim Standard"
+          ],
+          "Alternatives": [
+            {
+              "AlternativeName": "Caffeine_human_PO",
+              "GroupName": "COMPOUND_INTESTINAL_PERMEABILITY"
+            }
+          ],
+          "Processes": [
+            {
+              "Name": "CYP1A2-MM",
+              "MoleculeName": "CYP1A2"
+            },
+            {
+              "Name": "Renal Clearances-Birkett and Miners 1991",
+              "SystemicProcessType": "Renal"
+            }
+          ],
+          "Protocol": {
+            "Name": "Caffeine 200mg on Day 20+30min",
+            "Formulations": [
+              {
+                "Name": "Particle dissolution",
+                "Key": "Formulation"
+              }
+            ]
+          }
+        }
+      ],
+      "HasResults": true,
+      "IndividualAnalyses": [
+        {
+          "Axes": [
+            {
+              "Unit": "h",
+              "Dimension": "Time",
+              "Type": "X",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "None",
+              "Scaling": "Linear",
+              "NumberMode": "Normal"
+            },
+            {
+              "Unit": "µmol/l",
+              "Dimension": "Concentration (molar)",
+              "Type": "Y",
+              "GridLines": false,
+              "Visible": true,
+              "DefaultColor": "#FFFFFF",
+              "DefaultLineStyle": "Solid",
+              "Scaling": "Log",
+              "NumberMode": "Normal"
+            }
+          ],
+          "Curves": [
+            {
+              "Name": "Caffeine-Peripheral Venous Blood-Plasma-Concentration",
+              "X": "Time",
+              "Y": "Caffeine 200mg po|Organism|PeripheralVenousBlood|Caffeine|Plasma (Peripheral Venous Blood)",
+              "CurveOptions": {
+                "Color": "#FF0000",
+                "LegendIndex": 1
+              }
+            }
+          ],
+          "Name": "Time Profile Analysis",
+          "FontAndSize": {
+            "Fonts": {
+              "AxisSize": 10,
+              "LegendSize": 8,
+              "TitleSize": 16,
+              "DescriptionSize": 12,
+              "OriginSize": 8,
+              "FontFamilyName": "Microsoft Sans Serif",
+              "WatermarkSize": 32
+            }
+          },
+          "Settings": {
+            "SideMarginsEnabled": true,
+            "LegendPosition": "RightInside",
+            "BackColor": "#00FFFFFF",
+            "DiagramBackColor": "#FFFFFF"
+          },
+          "OriginText": "Ethinylestradiol-Caffeine-DDI\nCaffeine 200mg po\n2026-11-12 13:29"
+        }
+      ],
+      "OverwriteParameterSetSelections": [
+        {
+          "CompoundName": "Caffeine"
+        }
+      ]
+    }
+  ]
+}
