@@ -1,0 +1,2 @@
+After the 5 mg/kg infusion over 30 minutes (Blanchard), the simulation describes the observed concentrations from the end of the infusion up to 16 hours. During the infusion, the simulated concentrations are about 1.4 to 1.6 times higher than observed. After the 3 mg/kg dose ([Wahlländer 1989](#main-references)), the simulated decline is faster than observed: from 4 hours onward the simulated concentrations are below the observed values, and at 10 hours the simulation is about one third lower than the observed mean.
+
