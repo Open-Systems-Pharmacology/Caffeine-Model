@@ -4,9 +4,6 @@
 ## Repository files
 **_tbd._**
 
-## To do
-- [ ] Intestinal permeability: all simulations use the value "Caffeine_human_PO". Check the model performance with the other values stored in the Caffeine compound ("fitted" and "Caffeine_mouse_PO"). Then keep only the value that the simulations use and remove the other values from the compound.
-
 ## Code of conduct
 Everyone interacting in the Open Systems Pharmacology community (codebases, issue trackers, chat rooms, mailing lists etc...) is expected to follow the Open Systems Pharmacology [code of conduct](https://github.com/Open-Systems-Pharmacology/Suite/blob/master/CODE_OF_CONDUCT.md#contributor-covenant-code-of-conduct).
 
